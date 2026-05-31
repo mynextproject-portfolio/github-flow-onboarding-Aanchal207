@@ -1,6 +1,8 @@
-Hello, Developer!
+Hello, I'm Aanchal Sharma!
 
-Welcome to your first GitHub workflow project.
+Welcome to my first GitHub workflow project.
 
-This is a simple greeting file that you'll personalize
-as you practice the professional development workflow.
+I am a Computer Science student passionate about Data Analytics,
+Data Engineering, SQL, Python, AWS, and Power BI.
+
+Excited to learn professional GitHub workflows and build impactful projects.
